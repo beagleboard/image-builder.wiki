@@ -1,9 +1,13 @@
 __TOC__
 
+= Bootloading =
+* Serial kernel selector - extlinux.conf
+
 = Kernel features =
 
 == Firmware ==
 * X15 modules
+* WL1835
 
 = Network config =
 
