@@ -1,0 +1,21 @@
+__TOC__
+
+= Network config =
+
+= Network services =
+
+== Port 80: HTTP ==
+* Should move to nginix and add login/https
+* BoneScript
+* Enable/disable proxies via a login
+
+== Port 3000: Cloud9 IDE ==
+* Move to localhost only
+
+== Port 1880: Node RED ==
+* Move to localhost only
+
+== Port 22: SSH ==
+
+== Port 8080: Apache ==
+* Disable 
