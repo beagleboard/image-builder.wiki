@@ -1,5 +1,10 @@
 __TOC__
 
+= Kernel features =
+
+== Firmware ==
+* X15 modules
+
 = Network config =
 
 = Network services =
@@ -7,6 +12,7 @@ __TOC__
 == Port 80: HTTP ==
 * Should move to nginix and add login/https
 * BoneScript
+* Move static content to nginix
 * Enable/disable proxies via a login
 
 == Port 3000: Cloud9 IDE ==
@@ -16,6 +22,14 @@ __TOC__
 * Move to localhost only
 
 == Port 22: SSH ==
+* Disable root login
 
 == Port 8080: Apache ==
-* Disable 
+* Disable, move to nginix
+
+= User accounts =
+
+= Default packages =
+* TI compilers
+* PRU
+
