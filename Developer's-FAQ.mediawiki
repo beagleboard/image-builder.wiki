@@ -17,3 +17,6 @@
 === Connectivity issues: Windows / MAC / Linux drivers ===
 * Using the virtual serial
 * Using the hardware serial
+=== Custom board bring-up ===
+=== Consulting resources ===
+* https://beagleboard.org/resources
