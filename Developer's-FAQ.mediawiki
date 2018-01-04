@@ -27,6 +27,10 @@
 === Migration from other Linux SBCs like Raspberry Pi ===
 === Migration from microcontroller boards like Arduino and Launchpad/Energia ===
 === Cape/PocketCape development / support ===
+=== Documentation strategy ===
+=== Working with Seeed Grove and mikroBUS Click boards ===
+* I2C drivers
+* SPI drivers
 === Custom board bring-up ===
 === Consulting resources ===
 * [https://beagleboard.org/resources Resources]
