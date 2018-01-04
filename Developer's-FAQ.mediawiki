@@ -12,3 +12,5 @@
 === Support forums to monitor for the community ===
 === Dealing w/ returns / debugging questions ===
 === Connectivity issues: Windows / MAC / Linux drivers ===
+* Using the virtual serial
+* Using the hardware serial
