@@ -1,6 +1,11 @@
-= How BB.org manages distribution =
+= How is BeagleBoard.org funded? =
+=== Logo licensing ===
+* [https://beagleboard.org/logo Logos]
+* [https://beagleboard.org/trademark Trademarks]
+* Branding
+= How does BeagleBoard.org manage example/default distribution / image =
 === Customizations ===
-* https://github.com/rcn-ee/repos/tree/master/bb-customizations/
+* [https://github.com/rcn-ee/repos/tree/master/bb-customizations/ bb-customizations]
 * [[The Beagle experience defined]]
 === Submitting / Testing changes to BB.org branches / mainline Linux ===
 = Boot process =
@@ -9,6 +14,7 @@
 === Device trees ===
 = Recommendations on tools / languages =
 === Thoughts on Bonescript / where it is headed ===
+=== Thoughts on Adafruit_BBIO ===
 === Developing for PRUs ===
 === Developing drivers / kernel modules for other devices ===
 = Debugging / Support =
@@ -17,6 +23,8 @@
 === Connectivity issues: Windows / MAC / Linux drivers ===
 * Using the virtual serial
 * Using the hardware serial
+=== Migration from other Linux SBCs ===
+=== Cape/PocketCape development / support ===
 === Custom board bring-up ===
 === Consulting resources ===
-* https://beagleboard.org/resources
+* [https://beagleboard.org/resources Resources]
