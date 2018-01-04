@@ -1,4 +1,7 @@
-= Process for updates to BB.org images =
+= How BB.org manages distribution =
+=== Customizations ===
+* https://github.com/rcn-ee/repos/tree/master/bb-customizations/
+* 
 === Submitting / Testing changes to BB.org branches / mainline Linux ===
 = Boot process =
 === U-boot boot sequence ===
