@@ -7,6 +7,7 @@
 === Customizations ===
 * [https://github.com/rcn-ee/repos/tree/master/bb-customizations/ bb-customizations]
 * [[The Beagle experience defined]]
+* Plans
 === Submitting / Testing changes to BB.org branches / mainline Linux ===
 = Boot process =
 === U-boot boot sequence ===
