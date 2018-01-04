@@ -16,6 +16,7 @@
 === Thoughts on Bonescript / where it is headed ===
 === Thoughts on Adafruit_BBIO ===
 === Developing for PRUs ===
+* [https://gist.github.com/jadonk/2ecf864e1b3f250bad82c0eae12b7b64 PRU example]
 === Developing drivers / kernel modules for other devices ===
 = Debugging / Support =
 === Support forums to monitor for the community ===
@@ -23,7 +24,8 @@
 === Connectivity issues: Windows / MAC / Linux drivers ===
 * Using the virtual serial
 * Using the hardware serial
-=== Migration from other Linux SBCs ===
+=== Migration from other Linux SBCs like Raspberry Pi ===
+=== Migration from microcontroller boards like Arduino and Launchpad/Energia ===
 === Cape/PocketCape development / support ===
 === Custom board bring-up ===
 === Consulting resources ===
