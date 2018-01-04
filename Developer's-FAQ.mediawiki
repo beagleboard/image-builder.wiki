@@ -1,0 +1,14 @@
+= Process for updates to BB.org images =
+=== Submitting / Testing changes to BB.org branches / mainline Linux ===
+= Boot process =
+=== U-boot boot sequence ===
+=== Linux boot / SystemD ===
+=== Device trees ===
+= Recommendations on tools / languages =
+=== Thoughts on Bonescript / where it is headed ===
+=== Developing for PRUs ===
+=== Developing drivers / kernel modules for other devices ===
+= Debugging / Support =
+=== Support forums to monitor for the community ===
+=== Dealing w/ returns / debugging questions ===
+=== Connectivity issues: Windows / MAC / Linux drivers ===
