@@ -1,8 +1,11 @@
-= How is BeagleBoard.org funded? =
+= Intro to BeagleBoard.org =
+=== Family of products ===
+=== How is BeagleBoard.org funded? ===
 === Logo licensing ===
 * [https://beagleboard.org/logo Logos]
 * [https://beagleboard.org/trademark Trademarks]
 * Branding
+= Hands on with PocketBeagle & Bonescript exercise - boot to blink onboard LED = 
 = How does BeagleBoard.org manage example/default distribution / image =
 === Customizations ===
 * [https://github.com/rcn-ee/repos/tree/master/bb-customizations/ bb-customizations]
